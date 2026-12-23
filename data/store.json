@@ -1,0 +1,36 @@
+{
+  "designs": [
+    {
+      "id": "8b381798-0aa2-4ba6-9c7c-f89605be727e",
+      "owner": null,
+      "design": {
+        "title": "A good day, made better",
+        "name": "Rabia is turning 27 next year",
+        "message": "Good people, great cake & all the cool & minimal moments. Come celebrate rabia!",
+        "date": "Saturday, June 14 · 2:00 PM",
+        "place": "The garden, 24 Rose Lane",
+        "theme": "pink",
+        "font": "Playfair Display",
+        "emoji": "✿"
+      },
+      "updatedAt": "2026-12-23T18:41:55.143Z"
+    }
+  ],
+  "shares": [
+    {
+      "slug": "981376cb5c",
+      "design": {
+        "title": "A good day, made better",
+        "name": "Rabia is turning 27 next year",
+        "message": "Good people, great cake & all the cool & minimal moments. Come celebrate rabia!",
+        "date": "Saturday, June 14 · 2:00 PM",
+        "place": "The garden, 24 Rose Lane",
+        "theme": "pink",
+        "font": "Playfair Display",
+        "emoji": "✿"
+      },
+      "createdAt": "2026-12-23T18:41:58.918Z"
+    }
+  ],
+  "rsvps": []
+}
