@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 const app=express();
 const port=process.env.PORT||3001;
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const dataDir=path.join(root,'data');
+const dataDir=process.env.VIBECARD_DATA_DIR?path.resolve(process.env.VIBECARD_DATA_DIR):path.join(root,'data');
 const file=path.join(dataDir,'store.json');
 app.use(cors());app.use(express.json({limit:'8mb'}));
 async function store(){await mkdir(dataDir,{recursive:true});try{return JSON.parse(await readFile(file,'utf8'))}catch{return {designs:[],shares:[],rsvps:[]}}}

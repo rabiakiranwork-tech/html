@@ -1,0 +1,12 @@
+.editor-home-link {
+  position: relative;
+  z-index: 1;
+  border-radius: 4px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.editor-home-link:focus-visible {
+  outline: 2px solid #d88b90;
+  outline-offset: 4px;
+}

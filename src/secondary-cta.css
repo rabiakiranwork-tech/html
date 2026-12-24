@@ -1,0 +1,25 @@
+.secondary-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 15px;
+  border: 1px solid #e8c9c6;
+  border-radius: 9px;
+  background: transparent;
+  color: #b66c72;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.secondary-cta:hover {
+  border-color: #d9a1a0;
+  background: #fffaf6;
+  color: #9e555d;
+}
+
+.secondary-cta:focus-visible {
+  outline: 2px solid #d88b90;
+  outline-offset: 2px;
+}

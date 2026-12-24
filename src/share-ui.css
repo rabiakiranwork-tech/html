@@ -1,0 +1,52 @@
+.shared-card-preview {
+  margin: 14px 0;
+  padding: 18px 16px;
+  border-radius: 9px;
+  box-shadow: inset 0 0 0 1px #ffffff90;
+  color: #52413f;
+  text-align: center;
+}
+
+.shared-card-label {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.shared-card-emoji {
+  margin: 7px 0;
+  font-size: 25px;
+}
+
+.shared-card-title {
+  margin: 7px 0;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.shared-card-subtitle {
+  margin: 4px 0;
+  font-size: 12px;
+}
+
+.shared-card-message {
+  margin: 9px auto;
+  max-width: 290px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.shared-card-details {
+  margin-top: 9px;
+  font-size: 10px;
+}
+
+.share-url > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.share-url > button {
+  flex-shrink: 0;
+}

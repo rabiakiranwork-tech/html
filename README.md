@@ -19,4 +19,4 @@ Use `npm run build` to create a production bundle. Start the API with `npm run s
 - Shareable card slugs, public card view, and RSVP storage.
 - Express REST routes for templates, saved designs, concepts, share links, and RSVPs.
 
-Saved data is stored in `data/store.json`, created on first API write. AI concepts are generated locally from the supplied prompt details; connect a model provider in `server/index.js` to replace the starter concept generator. Email sign-in is represented by a UI placeholder; add an identity provider before using it for accounts.
+Saved data is stored in `data/store.json`, created on first API write. Set `VIBECARD_DATA_DIR` to a writable persistent directory when deploying so shared cards and RSVPs survive restarts. AI concepts are generated locally from the supplied prompt details; connect a model provider in `server/index.js` to replace the starter concept generator. Email sign-in is represented by a UI placeholder; add an identity provider before using it for accounts.
